@@ -24,6 +24,10 @@
   color: "#780000"
   url: https://iwslt.org/
 
+"WMT":
+  color: "#780000"
+  url: https://www2.statmt.org/
+
 "AAAI":
   color: "#11d68b"
 
