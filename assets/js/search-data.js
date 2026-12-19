@@ -28,7 +28,7 @@ ninja.data = [{
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/https:/raw.githubusercontent.com/sarapapi/sarapapi.github.io/3b1c121244feed9ab5dd9035d15ec130b70c6c57/assets/pdf/Sara_Papi_CV.pdf";
+            window.location.href = "/workspaces/sarapapi.github.io/assets/pdf/Sara_Papi_CV.pdf";
           },
         },{id: "post-a-post-with-plotly-js",
         
