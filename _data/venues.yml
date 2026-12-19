@@ -16,6 +16,9 @@
 "LREC-COLING":
   color: "#EE1C24"
 
+"LREC":
+  color: "#EE1C24"
+
 "TACL":
   color: "#000000"
   url: https://transacl.org/
